@@ -10,6 +10,17 @@ const projects = [
   github: "https://github.com/roxanaesmaeili/image-classification-deep-learning",
   image: "/images/projects/model_accuracy_comparison.png",
 },
+{
+  title: "Movie Recommendation System",
+  subtitle: "Recommendation Systems / Collaborative Filtering",
+  description:
+    "Built a movie recommendation system using collaborative filtering techniques to generate personalised recommendations. Explored user-based and item-based similarity approaches using the MovieLens dataset.",
+  tech:
+    "Python · Pandas · NumPy · Scikit-learn · Collaborative Filtering · MovieLens",
+  github:
+    "https://github.com/roxanaesmaeili/movie-recommendation-system",
+  image: "/images/projects/movie-recommendation-system.png",
+},
   {
     title: "AI Job Market Analysis",
     subtitle: "Data Analysis / Visualisation",
