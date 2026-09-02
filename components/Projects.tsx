@@ -1,26 +1,37 @@
 import ProjectCard from "@/components/ProjectCard";
 
 const projects = [
-{
-  title: "Sports Image Classification",
-  subtitle: "Deep Learning / Computer Vision",
-  description:
-    "Developed and compared deep learning models using transfer learning to classify sports images. Evaluated ResNet18 and EfficientNet based on accuracy, precision, recall and F1-score.",
-  tech: "Python · PyTorch · ResNet18 · EfficientNet · Computer Vision",
-  github: "https://github.com/roxanaesmaeili/image-classification-deep-learning",
-  image: "/images/projects/model_accuracy_comparison.png",
-},
-{
-  title: "Movie Recommendation System",
-  subtitle: "Recommendation Systems / Collaborative Filtering",
-  description:
-    "Built a movie recommendation system using collaborative filtering techniques to generate personalised recommendations. Explored user-based and item-based similarity approaches using the MovieLens dataset.",
-  tech:
-    "Python · Pandas · NumPy · Scikit-learn · Collaborative Filtering · MovieLens",
-  github:
-    "https://github.com/roxanaesmaeili/movie-recommendation-system",
-  image: "/images/projects/movie-recommendation-system.png",
-},
+  {
+    title: "Sports Image Classification",
+    subtitle: "Deep Learning / Computer Vision",
+    description:
+      "Developed and compared deep learning models using transfer learning to classify sports images. Evaluated ResNet18 and EfficientNet based on accuracy, precision, recall and F1-score.",
+    tech: "Python · PyTorch · ResNet18 · EfficientNet · Computer Vision",
+    github:
+      "https://github.com/roxanaesmaeili/image-classification-deep-learning",
+    image: "/images/projects/model_accuracy_comparison.png",
+  },
+  {
+    title: "Movie Recommendation System",
+    subtitle: "Recommendation Systems / Collaborative Filtering",
+    description:
+      "Built a movie recommendation system using collaborative filtering techniques to generate personalised recommendations. Explored user-based and item-based similarity approaches using the MovieLens dataset.",
+    tech:
+      "Python · Pandas · NumPy · Scikit-learn · Collaborative Filtering · MovieLens",
+    github:
+      "https://github.com/roxanaesmaeili/movie-recommendation-system",
+    image: "/images/projects/movie-recommendation-system.png",
+  },
+  {
+    title: "IMDb Sentiment Analysis",
+    subtitle: "Natural Language Processing / Classification",
+    description:
+      "Built an NLP classifier for IMDb movie reviews using TF-IDF and GridSearchCV. Compared Gradient Boosting, Random Forest, LinearSVC and SVC, with cross-validation F1-scores of 0.775 for LinearSVC and 0.778 for SVC.",
+    tech: "Python · Scikit-learn · NLP · TF-IDF · GridSearchCV · SVC",
+    github:
+      "https://github.com/roxanaesmaeili/imdb-sentiment-analysis",
+    image: "/images/projects/classification_report.png",
+  },
   {
     title: "AI Job Market Analysis",
     subtitle: "Data Analysis / Visualisation",
