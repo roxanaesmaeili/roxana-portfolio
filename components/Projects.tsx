@@ -8,7 +8,7 @@ const projects = [
       "Compared six architectures, including neural networks and fine-tuned BERT, for detecting malicious network traffic across N-BaIoT, UNSW-NB15 and TON-IoT. Evaluated classification performance and the trade-off between attack recall and false positives.",
     tech: "Python · PyTorch · Hugging Face Transformers · BERT · Scikit-learn",
     github: "https://github.com/roxanaesmaeili/deep-learning-intrusion-detection",
-    image: "",
+    image: "/images/projects/network-intrusion-detection.png",
   },
   {
     title: "Sports Image Classification",
