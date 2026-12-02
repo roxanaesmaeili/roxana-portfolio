@@ -25,13 +25,19 @@ export default function ProjectCard({
       className="group block overflow-hidden rounded-2xl border border-slate-200 bg-white transition-all duration-300 hover:-translate-y-2 hover:border-slate-300 hover:shadow-2xl dark:border-slate-700 dark:bg-slate-800 dark:hover:border-slate-600 dark:hover:shadow-slate-950/50"
     >
       <div className="relative h-64 overflow-hidden rounded-t-2xl bg-gradient-to-br from-slate-50 to-slate-100 p-4 dark:from-slate-800 dark:to-slate-900">
-        <Image
+        {image ? <Image
           src={image}
           alt={title}
           fill
           sizes="(max-width: 768px) 100vw, 33vw"
           className="object-contain transition duration-500 group-hover:scale-105"
-        />
+        /> : (
+          <div className="flex h-full flex-col items-center justify-center gap-4 px-6 text-center">
+            <span className="text-xs font-semibold uppercase tracking-widest text-blue-900 dark:text-blue-300">Deep Learning · Cybersecurity</span>
+            <p className="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">{title}</p>
+            <span className="text-sm text-slate-600 dark:text-slate-300">Neural networks & BERT</span>
+          </div>
+        )}
       </div>
 
       <div className="p-6">

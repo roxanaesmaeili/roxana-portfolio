@@ -2,6 +2,15 @@ import ProjectCard from "@/components/ProjectCard";
 
 const projects = [
   {
+    title: "Network Intrusion Detection",
+    subtitle: "Deep Learning Coursework 1 / Cybersecurity",
+    description:
+      "Compared six architectures, including neural networks and fine-tuned BERT, for detecting malicious network traffic across N-BaIoT, UNSW-NB15 and TON-IoT. Evaluated classification performance and the trade-off between attack recall and false positives.",
+    tech: "Python · PyTorch · Hugging Face Transformers · BERT · Scikit-learn",
+    github: "https://github.com/roxanaesmaeili/deep-learning-intrusion-detection",
+    image: "",
+  },
+  {
     title: "Sports Image Classification",
     subtitle: "Deep Learning / Computer Vision",
     description:
